@@ -1,0 +1,11 @@
+# robots.txt for The Project Faith
+User-agent: *
+Allow: /
+Disallow: /admin-dashboard.html
+Disallow: /admin-users.html
+Disallow: /admin-products.html
+Disallow: /admin-orders.html
+Disallow: /admin-condition.html
+
+Sitemap: https://theprojectfaith.com/sitemap.xml
+Host: theprojectfaith.com

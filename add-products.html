@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Products - The Project Faith</title>
+</head>
+<body>
+    <h1>Adding Shorts Products...</h1>
+    <div id="status">Initializing...</div>
+
+    <script>
+        // Products data
+        const products = [
+            {
+                id: 'shorts-olive',
+                name: 'Olive Shorts',
+                price: 15,
+                category: 'men',
+                subcategory: 'shorts',
+                images: ['images/shorts-olive.jpg'],
+                sizes: ['S', 'M', 'L', 'XL'],
+                stock: 10,
+                description: 'Comfortable olive athletic shorts with premium fabric and perfect fit.',
+                showOnProducts: true,
+                showOnHomepage: false,
+                rating: 4.5,
+                reviews: 12
+            },
+            {
+                id: 'shorts-burgundy',
+                name: 'Burgundy Shorts',
+                price: 15,
+                category: 'men',
+                subcategory: 'shorts',
+                images: ['images/shorts-burgundy.jpg'],
+                sizes: ['S', 'M', 'L', 'XL'],
+                stock: 10,
+                description: 'Stylish burgundy athletic shorts designed for comfort and performance.',
+                showOnProducts: true,
+                showOnHomepage: false,
+                rating: 4.7,
+                reviews: 8
+            },
+            {
+                id: 'shorts-black-logo',
+                name: 'Black Logo Shorts',
+                price: 15,
+                category: 'men',
+                subcategory: 'shorts',
+                images: ['images/shorts-black-logo.jpg'],
+                sizes: ['S', 'M', 'L', 'XL'],
+                stock: 10,
+                description: 'Classic black athletic shorts with white logo detailing.',
+                showOnProducts: true,
+                showOnHomepage: false,
+                rating: 4.8,
+                reviews: 15
+            },
+            {
+                id: 'shorts-lavender',
+                name: 'Lavender Shorts',
+                price: 15,
+                category: 'men',
+                subcategory: 'shorts',
+                images: ['images/shorts-lavender.jpg'],
+                sizes: ['S', 'M', 'L', 'XL'],
+                stock: 10,
+                description: 'Elegant light lavender athletic shorts with modern design.',
+                showOnProducts: true,
+                showOnHomepage: false,
+                rating: 4.6,
+                reviews: 6
+            },
+            {
+                id: 'shorts-red',
+                name: 'Red Shorts',
+                price: 15,
+                category: 'men',
+                subcategory: 'shorts',
+                images: ['images/shorts-red.jpg'],
+                sizes: ['S', 'M', 'L', 'XL'],
+                stock: 10,
+                description: 'Comfortable red athletic shorts with premium fabric and perfect fit.',
+                showOnProducts: true,
+                showOnHomepage: false,
+                rating: 4.5,
+                reviews: 10
+            },
+            {
+                id: 'shorts-blue',
+                name: 'Blue Shorts',
+                price: 15,
+                category: 'men',
+                subcategory: 'shorts',
+                images: ['images/shorts-blue.jpg'],
+                sizes: ['S', 'M', 'L', 'XL'],
+                stock: 10,
+                description: 'Comfortable blue athletic shorts with premium fabric and perfect fit.',
+                showOnProducts: true,
+                showOnHomepage: false,
+                rating: 4.5,
+                reviews: 10
+            },
+            {
+                id: 'shorts-green',
+                name: 'Green Shorts',
+                price: 15,
+                category: 'men',
+                subcategory: 'shorts',
+                images: ['images/shorts-green.jpg'],
+                sizes: ['S', 'M', 'L', 'XL'],
+                stock: 10,
+                description: 'Comfortable green athletic shorts with premium fabric and perfect fit.',
+                showOnProducts: true,
+                showOnHomepage: false,
+                rating: 4.5,
+                reviews: 10
+            },
+            {
+                id: 'shorts-yellow',
+                name: 'Yellow Shorts',
+                price: 15,
+                category: 'men',
+                subcategory: 'shorts',
+                images: ['images/shorts-yellow.jpg'],
+                sizes: ['S', 'M', 'L', 'XL'],
+                stock: 10,
+                description: 'Comfortable yellow athletic shorts with premium fabric and perfect fit.',
+                showOnProducts: true,
+                showOnHomepage: false,
+                rating: 4.5,
+                reviews: 10
+            },
+            {
+                id: 'shorts-purple',
+                name: 'Purple Shorts',
+                price: 15,
+                category: 'men',
+                subcategory: 'shorts',
+                images: ['images/shorts-purple.jpg'],
+                sizes: ['S', 'M', 'L', 'XL'],
+                stock: 10,
+                description: 'Comfortable purple athletic shorts with premium fabric and perfect fit.',
+                showOnProducts: true,
+                showOnHomepage: false,
+                rating: 4.5,
+                reviews: 10
+            },
+            {
+                id: 'shorts-orange',
+                name: 'Orange Shorts',
+                price: 15,
+                category: 'men',
+                subcategory: 'shorts',
+                images: ['images/shorts-orange.jpg'],
+                sizes: ['S', 'M', 'L', 'XL'],
+                stock: 10,
+                description: 'Comfortable orange athletic shorts with premium fabric and perfect fit.',
+                showOnProducts: true,
+                showOnHomepage: false,
+                rating: 4.5,
+                reviews: 10
+            },
+            {
+                id: 'shorts-pink',
+                name: 'Pink Shorts',
+                price: 15,
+                category: 'men',
+                subcategory: 'shorts',
+                images: ['images/shorts-pink.jpg'],
+                sizes: ['S', 'M', 'L', 'XL'],
+                stock: 10,
+                description: 'Comfortable pink athletic shorts with premium fabric and perfect fit.',
+                showOnProducts: true,
+                showOnHomepage: false,
+                rating: 4.5,
+                reviews: 10
+            },
+            {
+                id: 'shorts-gray',
+                name: 'Gray Shorts',
+                price: 15,
+                category: 'men',
+                subcategory: 'shorts',
+                images: ['images/shorts-gray.jpg'],
+                sizes: ['S', 'M', 'L', 'XL'],
+                stock: 10,
+                description: 'Comfortable gray athletic shorts with premium fabric and perfect fit.',
+                showOnProducts: true,
+                showOnHomepage: false,
+                rating: 4.5,
+                reviews: 10
+            },
+            {
+                id: 'shorts-white',
+                name: 'White Shorts',
+                price: 15,
+                category: 'men',
+                subcategory: 'shorts',
+                images: ['images/shorts-white.jpg'],
+                sizes: ['S', 'M', 'L', 'XL'],
+                stock: 10,
+                description: 'Comfortable white athletic shorts with premium fabric and perfect fit.',
+                showOnProducts: true,
+                showOnHomepage: false,
+                rating: 4.5,
+                reviews: 10
+            },
+            {
+                id: 'shorts-black',
+                name: 'Black Shorts',
+                price: 15,
+                category: 'men',
+                subcategory: 'shorts',
+                images: ['images/shorts-black.jpg'],
+                sizes: ['S', 'M', 'L', 'XL'],
+                stock: 10,
+                description: 'Comfortable black athletic shorts with premium fabric and perfect fit.',
+                showOnProducts: true,
+                showOnHomepage: false,
+                rating: 4.5,
+                reviews: 10
+            }
+        ];
+
+        function addProducts() {
+            const status = document.getElementById('status');
+
+            try {
+                // Load existing products
+                let existingProducts = [];
+                const stored = localStorage.getItem('vaith_products');
+                if (stored) {
+                    existingProducts = JSON.parse(stored);
+                    status.textContent = `Found ${existingProducts.length} existing products`;
+                } else {
+                    status.textContent = 'No existing products found, starting fresh';
+                }
+
+                // Add new products
+                let added = 0;
+                products.forEach(product => {
+                    // Check if product already exists
+                    const exists = existingProducts.find(p => p.id === product.id);
+                    if (!exists) {
+                        existingProducts.push(product);
+                        added++;
+                        status.textContent = `Added: ${product.name}`;
+                    } else {
+                        status.textContent = `Skipped (already exists): ${product.name}`;
+                    }
+                });
+
+                // Save back to localStorage
+                localStorage.setItem('vaith_products', JSON.stringify(existingProducts, null, 2));
+
+                status.textContent = `✅ Success! Added ${added} new products. Total products: ${existingProducts.length}`;
+                status.style.color = 'green';
+
+                // Show summary
+                setTimeout(() => {
+                    const summary = products.map(p => `- ${p.name} ($15)`).join('\n');
+                    const imageList = products.map(p => `<li>${p.images[0]}</li>`).join('');
+                    status.innerHTML = `
+                        <h2>Products Added Successfully!</h2>
+                        <pre>${summary}</pre>
+                        <p><strong>Next steps:</strong></p>
+                        <ol>
+                            <li>Save the product images to the <code>images/</code> folder with these filenames:</li>
+                            <ul>
+                                ${imageList}
+                            </ul>
+                            <li>Visit <a href="products.html" target="_blank">products.html</a> to see them listed</li>
+                            <li>Click on any product to view details</li>
+                        </ol>
+                        <p>You can now delete this file (add-products.html)</p>
+                    `;
+                }, 1000);
+
+            } catch (error) {
+                status.textContent = `❌ Error: ${error.message}`;
+                status.style.color = 'red';
+                console.error('Error adding products:', error);
+            }
+        }
+
+        // Run when page loads
+        document.addEventListener('DOMContentLoaded', addProducts);
+    </script>
+</body>
+</html>

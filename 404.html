@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found - The Project Faith</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="The page you’re looking for doesn’t exist. Return to The Project Faith homepage or browse products.">
+  <link rel="canonical" href="https://theprojectfaith.com/404.html">
+  <meta property="og:title" content="Page Not Found - The Project Faith">
+  <meta property="og:description" content="The page you’re looking for doesn’t exist. Return to homepage or browse products.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://theprojectfaith.com/404.html">
+  <meta property="og:image" content="https://theprojectfaith.com/images/hero-page-pic.jpeg">
+  <meta name="theme-color" content="#4B0082">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { padding-top: 80px; }
+    .not-found-container {
+      min-height: calc(100vh - 160px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1rem;
+    }
+    .not-found-card {
+      text-align: center;
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 2rem;
+      max-width: 640px;
+      width: 100%;
+      margin: 0 auto;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+    .not-found-code {
+      font-size: 5rem;
+      font-weight: 800;
+      margin: 0;
+      line-height: 1;
+      background: linear-gradient(135deg, #4B0082, #8a2be2);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .not-found-title {
+      font-size: 1.75rem;
+      margin: 0.75rem 0 0.5rem;
+      color: var(--text-color);
+    }
+    .not-found-desc {
+      color: var(--text-light);
+      margin-bottom: 1.5rem;
+    }
+    .not-found-actions {
+      display: flex;
+      gap: 0.75rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #4B0082, #6a1b9a);
+      color: #fff;
+      border: none;
+      padding: 12px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(75, 0, 130, 0.3);
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--text-color);
+      border: 2px solid var(--border-color);
+      padding: 12px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+    .btn-outline:hover {
+      border-color: #4B0082;
+      color: #4B0082;
+      transform: translateY(-1px);
+    }
+    .search-inline {
+      display: flex;
+      gap: 0.5rem;
+      margin-top: 1rem;
+      justify-content: center;
+    }
+    .search-inline input {
+      width: 100%;
+      max-width: 360px;
+      padding: 10px 14px;
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      background: var(--input-bg);
+      color: var(--text-color);
+    }
+    .search-inline button {
+      padding: 10px 14px;
+      border-radius: 10px;
+    }
+    .suggestions {
+      margin-top: 1.25rem;
+      color: var(--text-light);
+      font-size: 0.95rem;
+    }
+    .suggestions a {
+      color: var(--primary-color);
+      text-decoration: none;
+    }
+    .suggestions a:hover {
+      text-decoration: underline;
+    }
+    .navbar { position: fixed; top: 0; left: 0; right: 0; }
+  </style>
+</head>
+<body>
+  <!-- Navigation (simplified for 404 but styled consistently) -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-left">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">
+          <i class="fas fa-bars" aria-hidden="true"></i>
+        </button>
+        <div class="logo">
+          <a href="index.html" aria-label="The Project Faith home">
+            <svg width="150" height="40" viewBox="0 0 150 40" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" style="stop-color:#4B0082;stop-opacity:1" />
+                  <stop offset="100%" style="stop-color:#D8BFD8;stop-opacity:1" />
+                </linearGradient>
+              </defs>
+              <text x="5" y="28" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="url(#logoGradient)">The Project Faith</text>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="nav-center">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="sale.html">Sale</a></li>
+        </ul>
+        <div class="search-box">
+          <input type="text" placeholder="Search for products..." id="searchInput" aria-label="Search products">
+          <button class="search-btn" aria-label="Submit search"><i class="fas fa-search" aria-hidden="true"></i></button>
+        </div>
+      </div>
+
+      <div class="nav-right">
+        <div class="nav-icons">
+          <button class="nav-icon theme-toggle" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode">
+            <i class="fas fa-moon" id="themeIcon" aria-hidden="true"></i>
+          </button>
+          <a href="login.html" class="nav-icon" title="Login" aria-label="Login">
+            <i class="fas fa-user" aria-hidden="true"></i>
+          </a>
+          <button class="nav-icon" id="favoritesBtn" aria-label="Open favorites">
+            <i class="fas fa-heart" aria-hidden="true"></i>
+            <span class="badge" id="favoritesCount">0</span>
+          </button>
+          <button class="nav-icon" id="cartBtn" aria-label="Open shopping cart">
+            <i class="fas fa-shopping-cart" aria-hidden="true"></i>
+            <span class="badge" id="cartCount">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="not-found-container">
+    <section class="not-found-card" role="alert" aria-live="polite">
+      <p class="not-found-code">404</p>
+      <h1 class="not-found-title">Page Not Found</h1>
+      <p class="not-found-desc">The page you’re looking for might have been moved, deleted, or never existed.</p>
+      <div class="not-found-actions">
+        <button class="btn-primary" onclick="window.location.href='index.html'">Go to Homepage</button>
+        <button class="btn-outline" onclick="window.location.href='products.html'">Browse Products</button>
+      </div>
+
+      <div class="search-inline" aria-label="Search section">
+        <input type="text" id="searchInputInline" placeholder="Search products..." aria-label="Search products on site">
+        <button class="btn-primary" id="searchBtnInline">Search</button>
+      </div>
+
+      <div class="suggestions">
+        Or try one of these:
+        <a href="products.html?category=new-arrivals">New Arrivals</a> •
+        <a href="products.html?category=women">Women</a> •
+        <a href="products.html?category=men">Men</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section" style="text-align: center; max-width: 600px; margin: 0 auto;">
+          <h3>The Project Faith</h3>
+          <p>Your destination for trendy and affordable fashion.</p>
+          <div class="social-links" style="justify-content: center; margin-top: 1.5rem;">
+            <a href="https://www.instagram.com/the_project_faith?igsh=MXB6MGdjcDFhMGJ4cA%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@the_project_faith?_t=ZS-8yH5DE2wuif&_r=1" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
+            <a href="https://youtube.com/@the_project_faith?si=IzuWgm51yWY5xoEc" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 The Project Faith. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Overlay for modals -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Scripts -->
+  <script src="js/theme-toggle.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/store-status.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/favorites.js"></script>
+  <script>
+    // Inline search on 404
+    document.addEventListener('DOMContentLoaded', function() {
+      const input = document.getElementById('searchInputInline');
+      const btn = document.getElementById('searchBtnInline');
+
+      function goSearch() {
+        const q = (input.value || '').trim();
+        if (q) {
+          window.location.href = 'products.html?search=' + encodeURIComponent(q);
+        }
+      }
+
+      btn?.addEventListener('click', goSearch);
+      input?.addEventListener('keypress', function(e) {
+        if (e.key === 'Enter') goSearch();
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "name": "The Project Faith",
+  "short_name": "TPF",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4B0082",
+  "description": "Premium streetwear with purpose. Discover men’s and women’s collections, latest arrivals, and exclusive sales.",
+  "icons": [
+    {
+      "src": "images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
